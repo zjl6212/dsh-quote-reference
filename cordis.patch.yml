@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-quote-reference
+      name: '@local/dsh-quote-reference'
