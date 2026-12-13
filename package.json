@@ -1,0 +1,27 @@
+{
+  "name": "@local/dsh-quote-reference",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Add a 引用 (quote/reference) item to the delivered-file context menu: quote it into the current conversation or open a new conversation pre-filled with the reference",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}
